@@ -39,3 +39,5 @@ Please [open an issue](https://github.com/DaedalusTools/Daedalus/issues) using t
 <br>
 
 *Daedalus is an independent application, not affiliated with Valve.*
+
+*See [LICENSE.md](LICENSE.md) for the application terms and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for third-party notices.*
