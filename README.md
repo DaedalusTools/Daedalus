@@ -21,6 +21,19 @@ Daedalus is an editor for creating Portal 2 test chambers that builds on the ori
 - Discord integration.
 - So much more!
 
+## Requirements and Prerequisites
+
+Prior to download and installation, please ensure you meet the following system requirements:
+- Windows 10 version 1809 or later.
+- An OpenGL-capable graphics driver with sRGB frame buffer support (most up-to-date drivers support this).
+- *[NVIDIA GPU]. This is not required to run Daedalus in standalone mode. The puzzlemaker mode direct integration in Portal 2 currently requires this. Daedalus can still launch maps in Portal 2 in standalone mode.*
+
+Daedalus requires the following items to be installed:
+- [Portal 2](https://store.steampowered.com/app/620/Portal_2/). The Daedalus installer will auto detect it, but the location can be configured in Daedalus settings.
+- [BEE2-items 4.46.0](https://github.com/BEEmod/BEE2-items/archive/refs/tags/v4.46.0.zip). Download and install the BEE2-items source code zip, not packages.zip (the left link is correct). Once downloaded, extract to a saved location. The Daedalus installer will request the path during setup.
+
+**IMPORTANT**: If your BEE2-items copy contains bee_pack files, you **did not** download the correct artifact.
+
 ## Download and install
 
 Download the latest release from [Releases](https://github.com/DaedalusTools/Daedalus/releases).
@@ -28,9 +41,11 @@ Download the latest release from [Releases](https://github.com/DaedalusTools/Dae
 - **Installer:** Run the Windows x64 setup file; administrator access is not required.
 - **Portable:** Extract the complete ZIP to a writable folder and run `bin\daedalus.exe`.
 
-Requires Windows 10 version 1809 or later and an OpenGL-capable graphics driver. Install Portal 2 separately. The installer will auto detect it, but the location can be configured in Daedalus settings. Builds are unsigned, so Windows may display a SmartScreen warning. Use `SHA256SUMS.txt` to check download integrity.
+Builds are unsigned, so Windows may display a SmartScreen warning. Use `SHA256SUMS.txt` to check download integrity.
 
-Daedalus depends on a local installation of [BEE2-items 4.46.1](https://github.com/BEEmod/BEE2.4/releases/tag/2.4.46.1). **IMPORTANT**: Download and install BEE2-items using the source code zip, not the bundled zip. If your installed BEE2-items copy contains bee_pack files, you **did not** install it correctly. Once installed, extract the zip to a saved location. The Daedalus installer will ask for the path to this location during setup.
+## Updates
+
+Daedalus detects new versions available for download and applies updates automatically when approved.
 
 ## Report an issue
 
