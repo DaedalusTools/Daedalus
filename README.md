@@ -30,7 +30,7 @@ Prior to download and installation, please ensure you meet the following system 
 
 Daedalus requires the following items to be installed:
 - [Portal 2](https://store.steampowered.com/app/620/Portal_2/). The Daedalus installer will auto detect it, but the location can be configured in Daedalus settings.
-- [BEE2-items 4.46.0](https://github.com/BEEmod/BEE2-items/archive/refs/tags/v4.46.0.zip). Download and install the BEE2-items source code zip, not packages.zip (the left link is correct). Once downloaded, extract to a saved location. The Daedalus installer will request the path during setup.
+- [BEE2-items 4.46.0](https://github.com/BEEmod/BEE2-items/archive/refs/tags/v4.46.0.zip). Download and install the BEE2-items source code zip, not packages.zip (the left link is correct). Once downloaded, extract to a dedicated folder (not the Daedalus install folder). The Daedalus installer will request the path during setup.
 
 **IMPORTANT**: If your BEE2-items copy contains bee_pack files, you **did not** download the correct artifact.
 
@@ -39,13 +39,17 @@ Daedalus requires the following items to be installed:
 Download the latest release from [Releases](https://github.com/DaedalusTools/Daedalus/releases).
 
 - **Installer:** Run the Windows x64 setup file; administrator access is not required.
-- **Portable:** Extract the complete ZIP to a writable folder and run `bin\daedalus.exe`.
+- **Portable:** Extract the complete ZIP to a writable folder and run `bin\daedalus.exe`. In Edit->Settings->Item Packages add the path to your BEE2-items and restart Daedalus.
 
 Builds are unsigned, so Windows may display a SmartScreen warning. Use `SHA256SUMS.txt` to check download integrity.
 
 ## Updates
 
 Daedalus detects new versions available for download and applies updates automatically when approved.
+
+## FAQ
+
+See the page on the [wiki](https://github.com/DaedalusTools/Daedalus/wiki/FAQ).
 
 ## Report an issue
 
